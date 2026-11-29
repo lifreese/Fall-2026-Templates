@@ -39,7 +39,7 @@ namespace LevelDesign.Systems.Player
         [SerializeField] private float airAcceleration = 70f;
 
         [Header("Movement / Jumping")]
-        [SerializeField] private float jumpSpeed = 20f;
+        [SerializeField] private float jumpSpeed = 30f;
         [SerializeField] private float coyoteTime = .15f;
         
         [Header("Movement / Dash")]
