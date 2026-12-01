@@ -2047,7 +2047,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelDesign.Player
   PSM: {fileID: 6304618298330792376}
   playerCamera: {fileID: 1221536180353886574}
-  playerCharacter: {fileID: 0}
+  playerCharacter: {fileID: 7811324582011127627, guid: e1c7c51e3518fad4e9b63ba62d79b575, type: 3}
   characterDataM: {fileID: 6963475195789956524}
   uiM: {fileID: 8133621933325672386}
   checkpointM: {fileID: 0}

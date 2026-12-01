@@ -28,14 +28,14 @@ namespace LevelDesign
                 while((targetPosition - platform.transform.position).sqrMagnitude > 0.01f)
                 {
                     platform.transform.position = Vector3.MoveTowards(platform.transform.position,
-                        targetPosition, speed = Time.deltaTime);
+                        targetPosition, speed * Time.deltaTime);
                     yield return null;
                 }
 
                 targetPosition = targetPosition == pointA.transform.position
                     ? pointB.transform.position : pointA.transform.position;
                     
-                yield return new WaitforSeconds(delay);
+                yield return new WaitForSeconds(delay);
             }
         }
     }
